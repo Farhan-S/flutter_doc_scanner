@@ -28,4 +28,6 @@ migrate_working_dir/
 .dart_tool/
 build/
 node_modules
-config.bat
+
+# env files (secrets - never commit)
+.env*
